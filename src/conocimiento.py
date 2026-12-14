@@ -51,6 +51,24 @@ COORDENADAS = {
     "Calle 100": (14, 0),
 }
 
+# Tipo de estación (atributo usado por el modelo de aprendizaje supervisado).
+# Clasificación ilustrativa, no oficial.
+TIPO_ESTACION = {
+    "Portal Americas": "Portal",
+    "Banderas": "Intercambio",
+    "Mandalay": "Regular",
+    "Marsella": "Regular",
+    "Pradera": "Regular",
+    "Puente Aranda": "Regular",
+    "Ricaurte": "Intercambio",
+    "Avenida Jimenez": "Intercambio",
+    "Museo Nacional": "Regular",
+    "Calle 45": "Regular",
+    "Calle 72": "Intercambio",
+    "Calle 100": "Regular",
+}
+
+
 def listar_estaciones():
     """Devuelve los nombres de las estaciones registradas."""
     return sorted(BASE_CONOCIMIENTO.keys())

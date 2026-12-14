@@ -18,14 +18,23 @@ def heuristica(estacion, destino):
     return 0.5 * (abs(x1 - x2) + abs(y1 - y2))
 
 
-def buscar_ruta_a_estrella(origen, destino):
+def buscar_ruta_a_estrella(origen, destino, contexto=None):
     """
     Busca una ruta de costo mínimo.
+
+    Si se entrega `contexto` (diccionario con hora, dia_semana y, de forma
+    opcional, es_festivo, lluvia y evento_masivo), el árbol de decisión
+    predice la congestión de cada estación a la que se llega y se suma una
+    penalización en minutos al costo de la conexión. Sin contexto, el
+    comportamiento es el original. Las penalizaciones nunca son negativas,
+    por lo que la heurística sigue siendo admisible.
 
     Retorna un diccionario con:
       - ruta: lista de estaciones
       - costo_total: suma de los costos de las conexiones
       - visitadas: cantidad de estaciones expandidas
+      - congestion: (solo con contexto) nivel predicho por estación
+        a la que se llega en la ruta (el origen no cuenta)
 
     Si no hay ruta o alguna estación no existe, retorna None.
     """
@@ -34,6 +43,18 @@ def buscar_ruta_a_estrella(origen, destino):
 
     if origen == destino:
         return {"ruta": [origen], "costo_total": 0, "visitadas": 0}
+
+    niveles = {}
+
+    def costo_entrada(vecino):
+        """Penalización por congestión al llegar a `vecino`."""
+        if contexto is None:
+            return 0
+        if vecino not in niveles:
+            from congestion import predecir_congestion
+            niveles[vecino] = predecir_congestion(vecino, **contexto)
+        from congestion import penalizacion
+        return penalizacion(niveles[vecino])
 
     frontera = []
     contador = 0
@@ -60,14 +81,19 @@ def buscar_ruta_a_estrella(origen, destino):
                 ruta.append(anteriores[ruta[-1]])
             ruta.reverse()
 
-            return {
+            resultado = {
                 "ruta": ruta,
                 "costo_total": costo_actual,
                 "visitadas": len(visitadas),
             }
+            if contexto is not None:
+                resultado["congestion"] = {
+                    e: niveles[e] for e in ruta[1:] if e in niveles
+                }
+            return resultado
 
         for vecino, costo_conexion in BASE_CONOCIMIENTO[actual].items():
-            nuevo_costo = costo_actual + costo_conexion
+            nuevo_costo = costo_actual + costo_conexion + costo_entrada(vecino)
 
             if nuevo_costo < costos.get(vecino, float("inf")):
                 costos[vecino] = nuevo_costo

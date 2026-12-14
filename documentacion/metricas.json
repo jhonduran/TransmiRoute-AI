@@ -1,0 +1,132 @@
+{
+  "registros": 500,
+  "entrenamiento": 400,
+  "prueba": 100,
+  "exactitud_prueba": 0.75,
+  "f1_macro_prueba": 0.7222,
+  "exactitud_entrenamiento": 0.785,
+  "validacion_cruzada_5": {
+    "media": 0.734,
+    "desviacion": 0.0492
+  },
+  "clases": [
+    "Bajo",
+    "Medio",
+    "Alto"
+  ],
+  "matriz_confusion": [
+    [
+      45,
+      8,
+      0
+    ],
+    [
+      8,
+      18,
+      5
+    ],
+    [
+      0,
+      4,
+      12
+    ]
+  ],
+  "reporte": {
+    "Bajo": {
+      "precision": 0.8490566037735849,
+      "recall": 0.8490566037735849,
+      "f1-score": 0.8490566037735849,
+      "support": 53.0
+    },
+    "Medio": {
+      "precision": 0.6,
+      "recall": 0.5806451612903226,
+      "f1-score": 0.5901639344262295,
+      "support": 31.0
+    },
+    "Alto": {
+      "precision": 0.7058823529411765,
+      "recall": 0.75,
+      "f1-score": 0.7272727272727273,
+      "support": 16.0
+    },
+    "accuracy": 0.75,
+    "macro avg": {
+      "precision": 0.7183129855715872,
+      "recall": 0.7265672550213025,
+      "f1-score": 0.7221644218241806,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.7489411764705882,
+      "recall": 0.75,
+      "f1-score": 0.7493144560357675,
+      "support": 100.0
+    }
+  },
+  "importancia_atributos": {
+    "tipo_estacion_Regular": 0.3325,
+    "es_hora_pico": 0.2348,
+    "dia_semana": 0.1892,
+    "lluvia": 0.093,
+    "evento_masivo": 0.0562,
+    "hora": 0.0523,
+    "es_festivo": 0.0305,
+    "tipo_estacion_Intercambio": 0.0116,
+    "tipo_estacion_Portal": 0.0,
+    "es_fin_de_semana": 0.0
+  },
+  "profundidades": [
+    {
+      "profundidad": 1,
+      "exactitud_entrenamiento": 0.58,
+      "exactitud_prueba": 0.62
+    },
+    {
+      "profundidad": 2,
+      "exactitud_entrenamiento": 0.6775,
+      "exactitud_prueba": 0.66
+    },
+    {
+      "profundidad": 3,
+      "exactitud_entrenamiento": 0.7425,
+      "exactitud_prueba": 0.74
+    },
+    {
+      "profundidad": 4,
+      "exactitud_entrenamiento": 0.7725,
+      "exactitud_prueba": 0.77
+    },
+    {
+      "profundidad": 5,
+      "exactitud_entrenamiento": 0.7825,
+      "exactitud_prueba": 0.78
+    },
+    {
+      "profundidad": 6,
+      "exactitud_entrenamiento": 0.785,
+      "exactitud_prueba": 0.75
+    },
+    {
+      "profundidad": 7,
+      "exactitud_entrenamiento": 0.8025,
+      "exactitud_prueba": 0.76
+    },
+    {
+      "profundidad": 8,
+      "exactitud_entrenamiento": 0.805,
+      "exactitud_prueba": 0.8
+    },
+    {
+      "profundidad": 9,
+      "exactitud_entrenamiento": 0.81,
+      "exactitud_prueba": 0.77
+    },
+    {
+      "profundidad": 10,
+      "exactitud_entrenamiento": 0.81,
+      "exactitud_prueba": 0.75
+    }
+  ],
+  "profundidad_usada": 6
+}

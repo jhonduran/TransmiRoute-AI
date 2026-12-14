@@ -1,0 +1,79 @@
+|--- es_hora_pico <= 0.50
+|   |--- tipo_estacion_Regular <= 0.50
+|   |   |--- hora <= 21.50
+|   |   |   |--- hora <= 7.00
+|   |   |   |   |--- class: Bajo
+|   |   |   |--- hora >  7.00
+|   |   |   |   |--- lluvia <= 0.50
+|   |   |   |   |   |--- tipo_estacion_Intercambio <= 0.50
+|   |   |   |   |   |   |--- class: Medio
+|   |   |   |   |   |--- tipo_estacion_Intercambio >  0.50
+|   |   |   |   |   |   |--- class: Medio
+|   |   |   |   |--- lluvia >  0.50
+|   |   |   |   |   |--- dia_semana <= 3.50
+|   |   |   |   |   |   |--- class: Medio
+|   |   |   |   |   |--- dia_semana >  3.50
+|   |   |   |   |   |   |--- class: Alto
+|   |   |--- hora >  21.50
+|   |   |   |--- class: Bajo
+|   |--- tipo_estacion_Regular >  0.50
+|   |   |--- evento_masivo <= 0.50
+|   |   |   |--- lluvia <= 0.50
+|   |   |   |   |--- hora <= 13.50
+|   |   |   |   |   |--- hora <= 9.50
+|   |   |   |   |   |   |--- class: Bajo
+|   |   |   |   |   |--- hora >  9.50
+|   |   |   |   |   |   |--- class: Bajo
+|   |   |   |   |--- hora >  13.50
+|   |   |   |   |   |--- class: Bajo
+|   |   |   |--- lluvia >  0.50
+|   |   |   |   |--- hora <= 12.50
+|   |   |   |   |   |--- class: Bajo
+|   |   |   |   |--- hora >  12.50
+|   |   |   |   |   |--- dia_semana <= 2.50
+|   |   |   |   |   |   |--- class: Bajo
+|   |   |   |   |   |--- dia_semana >  2.50
+|   |   |   |   |   |   |--- class: Bajo
+|   |   |--- evento_masivo >  0.50
+|   |   |   |--- lluvia <= 0.50
+|   |   |   |   |--- class: Bajo
+|   |   |   |--- lluvia >  0.50
+|   |   |   |   |--- class: Medio
+|--- es_hora_pico >  0.50
+|   |--- dia_semana <= 4.50
+|   |   |--- tipo_estacion_Regular <= 0.50
+|   |   |   |--- dia_semana <= 1.50
+|   |   |   |   |--- hora <= 7.50
+|   |   |   |   |   |--- class: Alto
+|   |   |   |   |--- hora >  7.50
+|   |   |   |   |   |--- class: Alto
+|   |   |   |--- dia_semana >  1.50
+|   |   |   |   |--- hora <= 18.50
+|   |   |   |   |   |--- dia_semana <= 3.50
+|   |   |   |   |   |   |--- class: Alto
+|   |   |   |   |   |--- dia_semana >  3.50
+|   |   |   |   |   |   |--- class: Alto
+|   |   |   |   |--- hora >  18.50
+|   |   |   |   |   |--- class: Alto
+|   |   |--- tipo_estacion_Regular >  0.50
+|   |   |   |--- es_festivo <= 0.50
+|   |   |   |   |--- lluvia <= 0.50
+|   |   |   |   |   |--- dia_semana <= 2.50
+|   |   |   |   |   |   |--- class: Medio
+|   |   |   |   |   |--- dia_semana >  2.50
+|   |   |   |   |   |   |--- class: Medio
+|   |   |   |   |--- lluvia >  0.50
+|   |   |   |   |   |--- dia_semana <= 1.50
+|   |   |   |   |   |   |--- class: Alto
+|   |   |   |   |   |--- dia_semana >  1.50
+|   |   |   |   |   |   |--- class: Medio
+|   |   |   |--- es_festivo >  0.50
+|   |   |   |   |--- class: Bajo
+|   |--- dia_semana >  4.50
+|   |   |--- tipo_estacion_Regular <= 0.50
+|   |   |   |--- lluvia <= 0.50
+|   |   |   |   |--- class: Bajo
+|   |   |   |--- lluvia >  0.50
+|   |   |   |   |--- class: Medio
+|   |   |--- tipo_estacion_Regular >  0.50
+|   |   |   |--- class: Bajo

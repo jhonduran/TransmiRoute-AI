@@ -1,0 +1,501 @@
+id,estacion,tipo_estacion,hora,dia_semana,es_festivo,lluvia,evento_masivo,nivel_congestion
+1,Banderas,Intercambio,18,4,0,0,0,Medio
+2,Mandalay,Regular,18,5,0,0,0,Bajo
+3,Marsella,Regular,11,1,0,0,0,Bajo
+4,Ricaurte,Intercambio,6,3,1,0,0,Bajo
+5,Portal Americas,Portal,11,0,0,0,0,Medio
+6,Ricaurte,Intercambio,13,0,0,0,0,Bajo
+7,Calle 72,Intercambio,10,6,0,0,0,Bajo
+8,Calle 72,Intercambio,17,3,0,0,0,Alto
+9,Pradera,Regular,19,3,0,1,0,Alto
+10,Pradera,Regular,19,1,1,0,0,Bajo
+11,Calle 45,Regular,19,3,0,1,0,Medio
+12,Mandalay,Regular,16,3,0,0,0,Bajo
+13,Banderas,Intercambio,15,5,0,1,0,Medio
+14,Calle 45,Regular,9,2,0,1,1,Medio
+15,Ricaurte,Intercambio,10,3,0,0,0,Medio
+16,Museo Nacional,Regular,12,5,0,1,1,Medio
+17,Pradera,Regular,18,4,0,0,0,Medio
+18,Mandalay,Regular,13,3,0,0,0,Bajo
+19,Ricaurte,Intercambio,6,2,0,0,0,Alto
+20,Banderas,Intercambio,18,6,0,0,0,Bajo
+21,Portal Americas,Portal,9,0,0,0,0,Medio
+22,Banderas,Intercambio,19,4,0,0,0,Alto
+23,Museo Nacional,Regular,12,2,0,0,0,Bajo
+24,Museo Nacional,Regular,19,0,0,0,0,Alto
+25,Calle 100,Regular,15,5,0,0,0,Bajo
+26,Calle 100,Regular,16,4,1,0,0,Bajo
+27,Avenida Jimenez,Intercambio,6,1,0,0,0,Medio
+28,Mandalay,Regular,19,1,0,0,0,Medio
+29,Calle 72,Intercambio,19,0,0,0,0,Alto
+30,Puente Aranda,Regular,7,1,0,0,0,Alto
+31,Museo Nacional,Regular,21,6,0,1,0,Medio
+32,Calle 100,Regular,10,5,0,0,0,Bajo
+33,Museo Nacional,Regular,10,4,0,0,0,Bajo
+34,Marsella,Regular,10,3,0,0,0,Bajo
+35,Calle 100,Regular,21,0,0,0,0,Bajo
+36,Marsella,Regular,20,0,0,1,0,Bajo
+37,Avenida Jimenez,Intercambio,7,0,0,1,0,Alto
+38,Pradera,Regular,10,2,0,0,0,Bajo
+39,Ricaurte,Intercambio,5,1,0,0,0,Bajo
+40,Calle 100,Regular,21,4,0,1,0,Bajo
+41,Banderas,Intercambio,18,5,0,1,0,Medio
+42,Banderas,Intercambio,22,2,0,0,0,Bajo
+43,Ricaurte,Intercambio,21,3,0,0,0,Bajo
+44,Avenida Jimenez,Intercambio,18,2,0,0,0,Alto
+45,Mandalay,Regular,13,4,1,1,0,Bajo
+46,Pradera,Regular,13,1,0,0,0,Medio
+47,Calle 45,Regular,12,0,0,0,0,Bajo
+48,Calle 72,Intercambio,14,1,0,0,0,Alto
+49,Puente Aranda,Regular,6,3,0,0,0,Medio
+50,Museo Nacional,Regular,21,6,0,1,0,Bajo
+51,Mandalay,Regular,7,3,1,1,1,Medio
+52,Avenida Jimenez,Intercambio,14,4,0,0,0,Medio
+53,Pradera,Regular,20,3,0,1,0,Medio
+54,Avenida Jimenez,Intercambio,22,2,1,0,0,Bajo
+55,Banderas,Intercambio,20,0,0,1,0,Medio
+56,Avenida Jimenez,Intercambio,9,6,0,0,0,Bajo
+57,Museo Nacional,Regular,19,5,0,0,0,Bajo
+58,Banderas,Intercambio,20,3,0,0,0,Bajo
+59,Mandalay,Regular,13,1,0,0,0,Bajo
+60,Mandalay,Regular,12,2,0,1,0,Medio
+61,Puente Aranda,Regular,13,5,0,0,0,Bajo
+62,Calle 45,Regular,8,5,0,0,0,Bajo
+63,Calle 100,Regular,18,0,0,0,0,Alto
+64,Calle 100,Regular,16,0,0,1,0,Bajo
+65,Ricaurte,Intercambio,22,1,0,0,0,Bajo
+66,Pradera,Regular,6,1,0,1,0,Medio
+67,Banderas,Intercambio,15,0,0,0,0,Medio
+68,Marsella,Regular,14,3,0,0,0,Bajo
+69,Portal Americas,Portal,6,3,0,0,0,Alto
+70,Museo Nacional,Regular,18,6,0,0,0,Bajo
+71,Marsella,Regular,10,2,0,0,0,Bajo
+72,Banderas,Intercambio,7,5,0,0,0,Bajo
+73,Museo Nacional,Regular,13,0,0,0,0,Bajo
+74,Calle 72,Intercambio,9,5,0,0,0,Medio
+75,Avenida Jimenez,Intercambio,17,3,0,0,0,Medio
+76,Avenida Jimenez,Intercambio,10,3,0,0,0,Bajo
+77,Calle 72,Intercambio,22,0,0,0,0,Bajo
+78,Puente Aranda,Regular,16,0,0,1,0,Bajo
+79,Puente Aranda,Regular,18,5,0,0,0,Bajo
+80,Calle 100,Regular,5,0,1,0,0,Bajo
+81,Calle 45,Regular,20,1,0,0,0,Bajo
+82,Avenida Jimenez,Intercambio,19,5,0,1,0,Medio
+83,Marsella,Regular,16,0,0,0,0,Bajo
+84,Puente Aranda,Regular,6,4,0,0,1,Alto
+85,Avenida Jimenez,Intercambio,5,1,0,1,0,Bajo
+86,Puente Aranda,Regular,11,6,0,0,0,Bajo
+87,Puente Aranda,Regular,15,3,0,0,0,Bajo
+88,Banderas,Intercambio,9,4,0,1,0,Medio
+89,Puente Aranda,Regular,13,0,0,1,0,Bajo
+90,Banderas,Intercambio,19,4,0,0,0,Medio
+91,Ricaurte,Intercambio,15,4,1,0,0,Medio
+92,Calle 45,Regular,6,4,0,0,0,Medio
+93,Museo Nacional,Regular,10,1,0,0,0,Medio
+94,Pradera,Regular,22,3,0,0,0,Bajo
+95,Portal Americas,Portal,14,1,0,0,0,Medio
+96,Pradera,Regular,6,0,0,1,0,Alto
+97,Mandalay,Regular,8,5,0,0,1,Bajo
+98,Calle 45,Regular,17,5,0,0,0,Bajo
+99,Portal Americas,Portal,7,3,0,0,0,Alto
+100,Calle 72,Intercambio,18,4,0,0,0,Alto
+101,Portal Americas,Portal,8,5,0,1,0,Medio
+102,Marsella,Regular,21,6,0,0,0,Bajo
+103,Museo Nacional,Regular,7,3,0,1,0,Alto
+104,Mandalay,Regular,13,3,0,1,0,Medio
+105,Museo Nacional,Regular,9,1,0,0,0,Bajo
+106,Calle 45,Regular,9,1,0,0,0,Bajo
+107,Pradera,Regular,18,4,0,0,0,Medio
+108,Avenida Jimenez,Intercambio,10,3,0,0,0,Medio
+109,Calle 45,Regular,15,0,0,0,0,Bajo
+110,Puente Aranda,Regular,5,2,0,0,0,Bajo
+111,Calle 45,Regular,8,1,0,0,0,Medio
+112,Avenida Jimenez,Intercambio,15,0,0,0,0,Bajo
+113,Pradera,Regular,16,6,0,0,0,Bajo
+114,Mandalay,Regular,10,6,0,0,0,Bajo
+115,Marsella,Regular,18,5,0,0,0,Bajo
+116,Mandalay,Regular,6,6,0,1,0,Bajo
+117,Calle 45,Regular,5,3,0,0,0,Bajo
+118,Pradera,Regular,9,2,0,1,0,Bajo
+119,Calle 45,Regular,21,3,1,0,1,Bajo
+120,Pradera,Regular,21,4,0,0,0,Bajo
+121,Calle 72,Intercambio,19,2,0,0,0,Alto
+122,Avenida Jimenez,Intercambio,22,3,0,1,0,Bajo
+123,Museo Nacional,Regular,17,1,0,0,0,Medio
+124,Calle 100,Regular,17,4,0,1,0,Medio
+125,Portal Americas,Portal,6,4,0,0,0,Alto
+126,Calle 72,Intercambio,18,2,0,0,0,Medio
+127,Portal Americas,Portal,15,0,0,0,0,Alto
+128,Calle 72,Intercambio,6,0,0,1,0,Alto
+129,Puente Aranda,Regular,11,3,0,0,0,Bajo
+130,Mandalay,Regular,11,6,0,1,0,Bajo
+131,Calle 45,Regular,14,6,0,0,0,Bajo
+132,Portal Americas,Portal,20,1,0,1,0,Medio
+133,Avenida Jimenez,Intercambio,15,1,0,0,0,Medio
+134,Pradera,Regular,15,4,0,0,0,Bajo
+135,Calle 100,Regular,15,2,0,0,0,Bajo
+136,Banderas,Intercambio,7,0,0,1,1,Alto
+137,Marsella,Regular,6,6,0,0,0,Bajo
+138,Mandalay,Regular,20,0,0,1,0,Bajo
+139,Ricaurte,Intercambio,10,3,0,1,0,Medio
+140,Calle 72,Intercambio,7,0,0,0,0,Alto
+141,Marsella,Regular,19,3,0,0,0,Medio
+142,Puente Aranda,Regular,20,4,0,0,0,Bajo
+143,Mandalay,Regular,13,6,0,1,1,Medio
+144,Portal Americas,Portal,5,6,0,1,0,Medio
+145,Banderas,Intercambio,6,4,0,0,0,Medio
+146,Museo Nacional,Regular,13,0,0,0,0,Bajo
+147,Ricaurte,Intercambio,20,2,0,0,0,Medio
+148,Calle 45,Regular,6,2,0,0,0,Medio
+149,Calle 45,Regular,8,3,0,1,1,Alto
+150,Calle 72,Intercambio,11,0,0,0,0,Medio
+151,Pradera,Regular,10,0,0,1,0,Bajo
+152,Puente Aranda,Regular,6,1,0,0,1,Alto
+153,Marsella,Regular,22,4,0,0,0,Bajo
+154,Museo Nacional,Regular,7,4,0,1,0,Alto
+155,Calle 72,Intercambio,16,6,0,1,0,Medio
+156,Puente Aranda,Regular,20,6,0,1,0,Bajo
+157,Marsella,Regular,12,5,0,0,0,Bajo
+158,Portal Americas,Portal,17,6,0,0,0,Medio
+159,Avenida Jimenez,Intercambio,19,2,0,1,0,Alto
+160,Marsella,Regular,7,4,0,0,0,Alto
+161,Ricaurte,Intercambio,20,6,0,1,0,Bajo
+162,Puente Aranda,Regular,16,6,0,0,0,Bajo
+163,Museo Nacional,Regular,18,3,0,1,0,Medio
+164,Pradera,Regular,20,5,0,1,0,Medio
+165,Mandalay,Regular,5,1,0,0,0,Bajo
+166,Ricaurte,Intercambio,16,2,0,0,0,Medio
+167,Marsella,Regular,21,3,0,0,0,Bajo
+168,Mandalay,Regular,10,1,0,0,0,Bajo
+169,Calle 100,Regular,6,3,0,1,0,Medio
+170,Pradera,Regular,13,3,0,1,1,Medio
+171,Banderas,Intercambio,22,1,0,1,0,Medio
+172,Museo Nacional,Regular,10,5,0,0,0,Bajo
+173,Museo Nacional,Regular,22,2,1,1,0,Bajo
+174,Ricaurte,Intercambio,12,0,0,0,0,Bajo
+175,Avenida Jimenez,Intercambio,9,3,0,0,0,Medio
+176,Banderas,Intercambio,20,2,0,0,0,Medio
+177,Museo Nacional,Regular,21,2,0,1,0,Bajo
+178,Banderas,Intercambio,16,1,0,0,0,Medio
+179,Banderas,Intercambio,20,4,0,0,0,Bajo
+180,Puente Aranda,Regular,10,1,0,0,0,Bajo
+181,Calle 45,Regular,13,3,0,0,0,Bajo
+182,Marsella,Regular,8,6,0,0,0,Bajo
+183,Calle 72,Intercambio,14,6,0,1,1,Alto
+184,Calle 100,Regular,7,6,0,0,0,Bajo
+185,Ricaurte,Intercambio,12,3,0,0,0,Bajo
+186,Marsella,Regular,11,3,0,0,0,Bajo
+187,Ricaurte,Intercambio,11,0,0,0,0,Medio
+188,Pradera,Regular,8,6,0,0,0,Bajo
+189,Marsella,Regular,22,1,1,0,0,Bajo
+190,Calle 45,Regular,19,4,0,0,0,Medio
+191,Portal Americas,Portal,13,2,0,0,0,Bajo
+192,Museo Nacional,Regular,15,1,0,0,1,Bajo
+193,Calle 45,Regular,21,5,0,0,0,Bajo
+194,Portal Americas,Portal,8,2,0,0,0,Alto
+195,Puente Aranda,Regular,15,1,0,0,0,Bajo
+196,Portal Americas,Portal,12,2,0,0,0,Medio
+197,Calle 45,Regular,17,0,0,1,0,Alto
+198,Museo Nacional,Regular,7,5,0,0,0,Bajo
+199,Calle 100,Regular,7,6,0,1,0,Bajo
+200,Calle 45,Regular,21,6,0,1,0,Bajo
+201,Pradera,Regular,22,4,0,0,0,Bajo
+202,Museo Nacional,Regular,14,2,0,1,0,Bajo
+203,Ricaurte,Intercambio,15,2,0,0,0,Medio
+204,Mandalay,Regular,17,3,0,0,0,Medio
+205,Ricaurte,Intercambio,21,2,0,0,0,Bajo
+206,Puente Aranda,Regular,6,3,0,1,0,Alto
+207,Calle 45,Regular,9,3,0,1,0,Medio
+208,Museo Nacional,Regular,15,1,1,0,0,Bajo
+209,Calle 100,Regular,7,4,0,0,0,Medio
+210,Pradera,Regular,22,1,0,0,0,Bajo
+211,Museo Nacional,Regular,6,6,0,0,0,Bajo
+212,Banderas,Intercambio,9,4,0,0,0,Medio
+213,Marsella,Regular,14,1,0,0,0,Bajo
+214,Marsella,Regular,6,0,0,0,0,Alto
+215,Calle 100,Regular,12,1,0,0,0,Bajo
+216,Avenida Jimenez,Intercambio,21,5,0,0,0,Medio
+217,Portal Americas,Portal,19,1,0,1,0,Alto
+218,Mandalay,Regular,10,1,0,1,1,Medio
+219,Banderas,Intercambio,12,5,0,1,0,Alto
+220,Pradera,Regular,11,1,0,0,0,Bajo
+221,Mandalay,Regular,19,0,0,0,0,Medio
+222,Banderas,Intercambio,8,3,0,0,0,Medio
+223,Museo Nacional,Regular,8,4,0,1,0,Alto
+224,Pradera,Regular,5,5,0,0,0,Bajo
+225,Ricaurte,Intercambio,16,1,0,0,0,Bajo
+226,Mandalay,Regular,13,1,0,0,0,Bajo
+227,Avenida Jimenez,Intercambio,15,5,0,0,0,Bajo
+228,Marsella,Regular,14,0,0,0,0,Bajo
+229,Calle 45,Regular,18,0,0,0,0,Medio
+230,Pradera,Regular,7,2,0,0,1,Alto
+231,Avenida Jimenez,Intercambio,8,4,0,1,0,Alto
+232,Puente Aranda,Regular,19,3,0,1,0,Alto
+233,Mandalay,Regular,8,2,0,1,0,Alto
+234,Portal Americas,Portal,14,1,0,0,0,Medio
+235,Calle 100,Regular,5,3,0,0,0,Bajo
+236,Calle 72,Intercambio,5,6,0,1,0,Bajo
+237,Mandalay,Regular,16,2,0,0,0,Bajo
+238,Banderas,Intercambio,7,6,0,1,0,Medio
+239,Mandalay,Regular,22,0,0,1,0,Bajo
+240,Marsella,Regular,14,3,0,0,0,Bajo
+241,Mandalay,Regular,7,4,0,1,0,Medio
+242,Calle 45,Regular,15,2,0,0,0,Bajo
+243,Pradera,Regular,21,5,0,0,0,Bajo
+244,Calle 72,Intercambio,11,3,0,0,0,Medio
+245,Avenida Jimenez,Intercambio,11,3,0,0,0,Medio
+246,Banderas,Intercambio,19,3,0,1,0,Alto
+247,Calle 100,Regular,15,0,1,0,0,Bajo
+248,Portal Americas,Portal,21,4,1,1,0,Medio
+249,Avenida Jimenez,Intercambio,5,2,0,0,0,Bajo
+250,Portal Americas,Portal,15,5,0,0,0,Alto
+251,Puente Aranda,Regular,15,0,0,0,0,Bajo
+252,Calle 45,Regular,9,6,0,0,0,Bajo
+253,Ricaurte,Intercambio,15,6,0,0,0,Medio
+254,Puente Aranda,Regular,14,3,0,0,0,Bajo
+255,Ricaurte,Intercambio,11,0,0,0,0,Medio
+256,Mandalay,Regular,17,2,0,1,0,Medio
+257,Mandalay,Regular,17,4,0,0,0,Medio
+258,Banderas,Intercambio,15,3,0,1,0,Medio
+259,Mandalay,Regular,11,1,0,0,0,Medio
+260,Banderas,Intercambio,9,0,0,0,0,Bajo
+261,Banderas,Intercambio,12,2,0,0,0,Medio
+262,Avenida Jimenez,Intercambio,8,4,0,0,1,Alto
+263,Pradera,Regular,20,6,0,1,0,Bajo
+264,Banderas,Intercambio,17,3,0,0,0,Alto
+265,Ricaurte,Intercambio,6,1,0,1,0,Alto
+266,Ricaurte,Intercambio,8,0,0,0,0,Alto
+267,Museo Nacional,Regular,20,2,0,0,0,Bajo
+268,Ricaurte,Intercambio,22,6,0,0,0,Bajo
+269,Mandalay,Regular,13,6,0,0,0,Bajo
+270,Calle 72,Intercambio,18,0,0,0,0,Alto
+271,Banderas,Intercambio,5,2,0,0,0,Bajo
+272,Banderas,Intercambio,16,6,0,0,0,Bajo
+273,Calle 72,Intercambio,7,6,0,1,0,Medio
+274,Avenida Jimenez,Intercambio,9,3,0,1,0,Alto
+275,Museo Nacional,Regular,20,4,0,1,0,Bajo
+276,Ricaurte,Intercambio,16,6,0,0,0,Bajo
+277,Mandalay,Regular,8,4,0,0,0,Alto
+278,Calle 45,Regular,18,5,0,1,0,Bajo
+279,Pradera,Regular,6,4,0,0,0,Bajo
+280,Mandalay,Regular,6,3,0,0,1,Medio
+281,Calle 100,Regular,9,5,0,1,0,Bajo
+282,Museo Nacional,Regular,13,6,0,0,1,Medio
+283,Portal Americas,Portal,16,5,0,0,0,Alto
+284,Pradera,Regular,18,4,0,0,0,Medio
+285,Portal Americas,Portal,11,4,0,0,0,Bajo
+286,Mandalay,Regular,14,1,0,1,0,Bajo
+287,Banderas,Intercambio,18,1,0,1,0,Alto
+288,Puente Aranda,Regular,10,1,0,0,0,Bajo
+289,Calle 100,Regular,17,5,0,0,0,Bajo
+290,Calle 100,Regular,12,1,0,1,0,Bajo
+291,Banderas,Intercambio,6,2,0,0,0,Medio
+292,Mandalay,Regular,12,5,0,1,0,Bajo
+293,Calle 100,Regular,13,2,0,0,0,Bajo
+294,Calle 72,Intercambio,11,0,0,0,0,Bajo
+295,Marsella,Regular,18,0,0,0,0,Medio
+296,Ricaurte,Intercambio,13,4,0,0,0,Medio
+297,Pradera,Regular,6,4,0,0,0,Medio
+298,Avenida Jimenez,Intercambio,18,3,0,1,0,Alto
+299,Avenida Jimenez,Intercambio,20,5,0,0,0,Medio
+300,Ricaurte,Intercambio,7,2,0,0,0,Medio
+301,Ricaurte,Intercambio,15,4,0,1,1,Alto
+302,Calle 45,Regular,18,2,0,0,0,Medio
+303,Calle 100,Regular,19,6,0,0,0,Bajo
+304,Calle 45,Regular,22,5,0,1,0,Bajo
+305,Marsella,Regular,9,0,0,1,0,Medio
+306,Mandalay,Regular,15,2,0,1,1,Alto
+307,Calle 72,Intercambio,22,6,0,1,0,Medio
+308,Avenida Jimenez,Intercambio,18,0,0,0,0,Alto
+309,Calle 100,Regular,8,3,0,0,0,Medio
+310,Calle 72,Intercambio,7,6,0,0,0,Bajo
+311,Avenida Jimenez,Intercambio,9,6,0,0,0,Bajo
+312,Portal Americas,Portal,7,1,0,0,0,Alto
+313,Calle 100,Regular,21,3,0,1,0,Bajo
+314,Pradera,Regular,5,6,0,0,0,Bajo
+315,Museo Nacional,Regular,12,1,0,0,0,Bajo
+316,Avenida Jimenez,Intercambio,12,6,0,0,0,Medio
+317,Marsella,Regular,5,6,0,0,0,Bajo
+318,Puente Aranda,Regular,15,0,0,0,0,Bajo
+319,Avenida Jimenez,Intercambio,20,1,0,0,0,Bajo
+320,Marsella,Regular,12,0,0,0,0,Bajo
+321,Puente Aranda,Regular,12,5,0,0,0,Bajo
+322,Pradera,Regular,10,4,0,1,0,Bajo
+323,Avenida Jimenez,Intercambio,17,5,0,0,0,Bajo
+324,Ricaurte,Intercambio,16,3,0,1,0,Medio
+325,Banderas,Intercambio,10,3,0,0,0,Medio
+326,Pradera,Regular,9,5,0,0,0,Bajo
+327,Ricaurte,Intercambio,19,6,0,1,0,Medio
+328,Avenida Jimenez,Intercambio,15,3,1,0,0,Bajo
+329,Puente Aranda,Regular,12,2,1,0,0,Bajo
+330,Ricaurte,Intercambio,9,5,0,0,0,Bajo
+331,Calle 72,Intercambio,19,5,0,1,1,Medio
+332,Calle 100,Regular,12,4,0,0,0,Medio
+333,Banderas,Intercambio,13,0,0,0,0,Bajo
+334,Museo Nacional,Regular,22,4,0,0,0,Bajo
+335,Pradera,Regular,10,5,0,1,0,Bajo
+336,Calle 100,Regular,11,0,0,1,0,Bajo
+337,Portal Americas,Portal,15,0,0,0,0,Medio
+338,Pradera,Regular,21,4,0,0,0,Bajo
+339,Mandalay,Regular,19,5,0,1,0,Bajo
+340,Calle 45,Regular,17,2,0,0,0,Medio
+341,Calle 100,Regular,10,5,0,0,0,Bajo
+342,Calle 100,Regular,22,3,0,0,0,Bajo
+343,Banderas,Intercambio,16,6,0,0,0,Bajo
+344,Banderas,Intercambio,15,0,0,0,0,Medio
+345,Calle 45,Regular,12,5,0,1,0,Bajo
+346,Portal Americas,Portal,5,5,0,0,0,Medio
+347,Portal Americas,Portal,21,6,0,0,0,Medio
+348,Mandalay,Regular,7,0,0,0,0,Medio
+349,Marsella,Regular,13,6,0,0,0,Bajo
+350,Ricaurte,Intercambio,7,0,1,0,0,Bajo
+351,Portal Americas,Portal,5,1,0,0,0,Bajo
+352,Marsella,Regular,8,2,0,0,0,Bajo
+353,Calle 100,Regular,21,6,0,0,0,Bajo
+354,Marsella,Regular,19,1,0,1,0,Alto
+355,Pradera,Regular,22,0,0,0,0,Bajo
+356,Ricaurte,Intercambio,10,1,0,0,0,Medio
+357,Calle 100,Regular,22,3,0,0,0,Bajo
+358,Ricaurte,Intercambio,16,3,0,0,0,Medio
+359,Portal Americas,Portal,18,5,0,0,0,Medio
+360,Calle 72,Intercambio,14,5,0,0,0,Bajo
+361,Ricaurte,Intercambio,14,1,0,1,0,Medio
+362,Avenida Jimenez,Intercambio,17,0,1,0,1,Alto
+363,Banderas,Intercambio,7,3,0,0,0,Alto
+364,Museo Nacional,Regular,16,6,0,1,0,Medio
+365,Calle 72,Intercambio,14,4,0,0,0,Bajo
+366,Banderas,Intercambio,22,6,0,0,0,Medio
+367,Pradera,Regular,11,5,0,1,0,Bajo
+368,Calle 100,Regular,11,0,0,0,0,Bajo
+369,Marsella,Regular,19,1,0,0,0,Bajo
+370,Portal Americas,Portal,8,0,0,0,0,Alto
+371,Banderas,Intercambio,19,3,0,0,1,Alto
+372,Ricaurte,Intercambio,14,6,0,1,0,Medio
+373,Calle 100,Regular,21,1,0,1,0,Bajo
+374,Ricaurte,Intercambio,21,4,0,0,0,Bajo
+375,Portal Americas,Portal,6,4,0,0,0,Alto
+376,Portal Americas,Portal,21,6,0,0,0,Medio
+377,Calle 72,Intercambio,8,5,0,0,0,Bajo
+378,Mandalay,Regular,22,6,0,0,0,Bajo
+379,Museo Nacional,Regular,16,3,0,0,0,Bajo
+380,Ricaurte,Intercambio,13,0,0,0,0,Medio
+381,Pradera,Regular,18,0,0,0,0,Medio
+382,Calle 45,Regular,5,3,0,0,0,Bajo
+383,Portal Americas,Portal,13,1,0,0,1,Alto
+384,Banderas,Intercambio,13,0,0,0,0,Medio
+385,Mandalay,Regular,5,4,0,0,0,Bajo
+386,Museo Nacional,Regular,13,1,0,0,0,Bajo
+387,Puente Aranda,Regular,14,1,1,0,0,Bajo
+388,Museo Nacional,Regular,18,0,0,0,1,Alto
+389,Calle 100,Regular,18,6,0,0,0,Bajo
+390,Calle 45,Regular,22,6,0,1,0,Bajo
+391,Marsella,Regular,7,5,0,0,1,Bajo
+392,Calle 72,Intercambio,6,5,0,0,0,Medio
+393,Calle 45,Regular,13,0,1,0,0,Bajo
+394,Banderas,Intercambio,5,0,0,0,0,Bajo
+395,Ricaurte,Intercambio,9,6,0,0,0,Bajo
+396,Marsella,Regular,12,5,0,0,0,Bajo
+397,Calle 100,Regular,8,4,1,0,0,Bajo
+398,Calle 45,Regular,13,1,0,1,0,Medio
+399,Calle 45,Regular,17,3,0,0,0,Medio
+400,Mandalay,Regular,5,6,0,0,1,Bajo
+401,Marsella,Regular,7,6,0,0,0,Bajo
+402,Calle 100,Regular,21,6,0,0,0,Bajo
+403,Portal Americas,Portal,22,3,0,0,0,Bajo
+404,Calle 72,Intercambio,13,4,1,0,0,Bajo
+405,Ricaurte,Intercambio,6,5,0,1,1,Medio
+406,Calle 100,Regular,9,1,0,0,0,Bajo
+407,Calle 45,Regular,6,4,0,0,0,Medio
+408,Avenida Jimenez,Intercambio,5,3,0,0,0,Bajo
+409,Portal Americas,Portal,20,3,0,0,0,Medio
+410,Puente Aranda,Regular,6,6,0,1,0,Bajo
+411,Avenida Jimenez,Intercambio,6,1,1,0,0,Medio
+412,Museo Nacional,Regular,14,5,0,1,0,Bajo
+413,Puente Aranda,Regular,5,4,0,0,0,Bajo
+414,Mandalay,Regular,8,1,0,0,0,Medio
+415,Avenida Jimenez,Intercambio,12,3,0,1,0,Medio
+416,Calle 45,Regular,14,2,0,1,0,Bajo
+417,Mandalay,Regular,22,4,0,0,0,Bajo
+418,Puente Aranda,Regular,10,4,0,0,0,Bajo
+419,Calle 72,Intercambio,17,1,0,0,1,Alto
+420,Avenida Jimenez,Intercambio,10,1,0,1,0,Medio
+421,Calle 45,Regular,8,1,0,0,0,Medio
+422,Calle 45,Regular,17,0,0,0,0,Medio
+423,Pradera,Regular,21,6,0,1,0,Bajo
+424,Banderas,Intercambio,11,2,0,0,0,Bajo
+425,Marsella,Regular,21,6,0,0,1,Bajo
+426,Calle 45,Regular,7,4,0,0,0,Medio
+427,Puente Aranda,Regular,18,2,0,0,0,Medio
+428,Puente Aranda,Regular,13,2,1,0,0,Bajo
+429,Calle 100,Regular,8,4,0,0,0,Medio
+430,Calle 45,Regular,22,5,0,0,0,Bajo
+431,Calle 45,Regular,14,0,0,1,0,Medio
+432,Puente Aranda,Regular,14,6,0,0,0,Bajo
+433,Avenida Jimenez,Intercambio,7,4,0,0,0,Alto
+434,Pradera,Regular,21,4,0,0,0,Bajo
+435,Banderas,Intercambio,15,4,0,0,0,Bajo
+436,Calle 100,Regular,21,2,0,1,0,Bajo
+437,Portal Americas,Portal,18,0,0,0,0,Alto
+438,Calle 100,Regular,8,2,0,1,0,Medio
+439,Puente Aranda,Regular,5,6,0,0,0,Bajo
+440,Portal Americas,Portal,9,3,0,0,0,Medio
+441,Calle 45,Regular,15,4,0,1,0,Bajo
+442,Puente Aranda,Regular,18,2,0,1,0,Medio
+443,Museo Nacional,Regular,21,5,0,1,0,Bajo
+444,Avenida Jimenez,Intercambio,10,1,0,1,0,Medio
+445,Mandalay,Regular,13,5,0,0,0,Bajo
+446,Marsella,Regular,18,2,0,0,0,Alto
+447,Museo Nacional,Regular,6,2,1,0,0,Bajo
+448,Calle 100,Regular,5,0,0,0,0,Bajo
+449,Puente Aranda,Regular,6,3,0,0,0,Medio
+450,Puente Aranda,Regular,20,3,0,0,0,Bajo
+451,Ricaurte,Intercambio,5,2,0,0,0,Bajo
+452,Mandalay,Regular,19,2,0,0,0,Alto
+453,Portal Americas,Portal,10,5,0,0,0,Bajo
+454,Calle 45,Regular,8,4,0,0,0,Medio
+455,Mandalay,Regular,7,3,1,0,0,Bajo
+456,Avenida Jimenez,Intercambio,11,5,0,1,0,Medio
+457,Puente Aranda,Regular,11,3,0,0,0,Bajo
+458,Avenida Jimenez,Intercambio,14,0,0,0,0,Medio
+459,Mandalay,Regular,21,2,0,0,0,Bajo
+460,Pradera,Regular,14,6,0,0,0,Bajo
+461,Calle 100,Regular,14,6,0,1,0,Bajo
+462,Mandalay,Regular,7,0,0,1,0,Alto
+463,Puente Aranda,Regular,6,1,0,1,0,Alto
+464,Puente Aranda,Regular,9,5,0,0,0,Bajo
+465,Mandalay,Regular,10,6,0,0,0,Bajo
+466,Portal Americas,Portal,12,3,0,0,0,Bajo
+467,Portal Americas,Portal,14,2,0,1,0,Medio
+468,Mandalay,Regular,18,4,0,0,0,Medio
+469,Pradera,Regular,16,6,0,0,0,Bajo
+470,Marsella,Regular,20,3,0,0,0,Bajo
+471,Calle 100,Regular,8,0,0,0,0,Medio
+472,Portal Americas,Portal,18,3,0,0,0,Alto
+473,Calle 45,Regular,5,5,0,1,0,Bajo
+474,Banderas,Intercambio,11,3,0,1,0,Medio
+475,Puente Aranda,Regular,11,5,0,0,0,Bajo
+476,Pradera,Regular,21,6,0,0,1,Bajo
+477,Ricaurte,Intercambio,20,4,0,1,0,Alto
+478,Marsella,Regular,8,0,0,0,0,Medio
+479,Puente Aranda,Regular,5,4,0,0,0,Bajo
+480,Ricaurte,Intercambio,17,2,0,1,0,Alto
+481,Calle 72,Intercambio,7,0,0,1,0,Alto
+482,Calle 100,Regular,19,2,0,0,0,Medio
+483,Avenida Jimenez,Intercambio,21,6,0,0,0,Bajo
+484,Pradera,Regular,14,4,1,0,0,Bajo
+485,Banderas,Intercambio,11,2,0,0,0,Medio
+486,Avenida Jimenez,Intercambio,19,1,0,0,0,Alto
+487,Museo Nacional,Regular,10,6,0,0,0,Bajo
+488,Calle 45,Regular,18,6,0,1,0,Bajo
+489,Calle 100,Regular,9,1,1,0,0,Bajo
+490,Mandalay,Regular,9,3,0,0,1,Medio
+491,Mandalay,Regular,16,0,1,0,0,Bajo
+492,Ricaurte,Intercambio,11,3,0,0,0,Medio
+493,Calle 45,Regular,20,2,0,1,0,Bajo
+494,Avenida Jimenez,Intercambio,8,1,0,0,0,Alto
+495,Pradera,Regular,16,6,0,1,0,Bajo
+496,Banderas,Intercambio,11,2,0,0,0,Medio
+497,Marsella,Regular,13,4,1,1,0,Bajo
+498,Pradera,Regular,19,4,0,0,0,Bajo
+499,Calle 45,Regular,18,0,0,1,0,Alto
+500,Calle 45,Regular,21,6,0,0,0,Bajo
